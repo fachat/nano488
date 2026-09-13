@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "nano_ieee488_v1.1b-eagle-import") (type "KiCad") (uri "${KIPRJMOD}/nano_ieee488_v1.1b-eagle-import.kicad_sym") (options "") (descr ""))
+)
